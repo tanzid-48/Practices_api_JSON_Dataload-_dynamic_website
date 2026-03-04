@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User API</title>
+</head>
+<style>
+    #user-container {
+        max-width: 1160px;
+        margin: 50px auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        grid-gap: 20px;
+        row-gap: 30px;
+    }
+
+    .user-card {
+        border: 1px solid #ddd;
+        padding: 10px;
+        border-radius: 10px;
+        height: 100%;
+        box-shadow: 1px 1px 1px 1px grey;
+        background-color: antiquewhite;
+
+        text-align: center;
+
+    }
+</style>
+
+<body>
+    <h1 class="title">This is Our User title</h1>
+
+    <button onclick="loadUser()">Click to watch User List</button>
+
+    <section id="user-container">
+        <div class="user-card">
+
+        </div>
+    </section>
+
+
+    <script src="./user.js"></script>
+</body>
+
+</html>
